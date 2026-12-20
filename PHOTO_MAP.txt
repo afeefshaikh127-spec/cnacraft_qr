@@ -1,0 +1,186 @@
+CANACRAFT PHOTO ASSIGNMENT
+=========================
+Images are selected by each menu item's name, using the matching food/drink type below.
+These are representative stock photos, not photographs of CANACRAFT's exact plated recipe or branded drink.
+Photos load from Unsplash at 560px / quality 58 and lazy-load as the customer scrolls.
+
+- Paneer 65 — Paneer dish photo
+- Molten Melt Poppers — General food photo
+- Golden Crunch Chicken Popcorn — Chicken dish photo
+- Fire-Roasted Salsa & Corn Tortilla Nachos — General food photo
+- House-made Fries — Fries/potato photo
+- Fire Glazed Paneer Toss — Paneer dish photo
+- Wok-Tossed Garden Crisp — Salad/vegetable photo
+- Sweet Chilli Glazed Apple Chicken — Chicken dish photo
+- Coastal Garlic Butter Prawns — Seafood photo
+- Canacraft Signature Chicken Lollipop — Chicken dish photo
+- Smoked Wok Chilli Paneer — Paneer dish photo
+- Crisp Tempura Chilli Chicken — Chicken dish photo
+- Burnt Garlic & Basil Fried Rice — Rice dish photo
+- Artisan Garden Fried Rice — Rice dish photo
+- Artisan Garden Noodles — Noodles photo
+- Crispy Chicken & Garlic Fried Rice — Rice dish photo
+- Schezwan Pepper Chicken Fried Rice — Rice dish photo
+- Schezwan Pepper Chicken Noodles — Noodles photo
+- Garden Pomodoro Pasta — Pasta photo
+- Truffled Wild Garlic Velouté Pasta — Pasta photo
+- Artisan Blush Rose Pasta — Pasta photo
+- Country Style Chicken Pomodoro Pasta — Pasta photo
+- Roasted Garlic & Chicken Pasta — Pasta photo
+- Smoked Chicken Blush Rose Pasta — Pasta photo
+- Veggies Garden Flatbread — Pizza/flatbread photo
+- Classic Margherita — General food photo
+- Fiery Paneer Flatbread — Pizza/flatbread photo
+- Smokey Chicken Flatbread — Pizza/flatbread photo
+- Murgh Musallam — Chicken dish photo
+- Butter Chicken (Boneless) — Chicken dish photo
+- Butter Chicken (Bone) — Chicken dish photo
+- Chicken Tikka Masala — Chicken dish photo
+- Chicken Kadhai — Chicken dish photo
+- Chicken Ghee Roast — Chicken dish photo
+- Kori Roti — General food photo
+- Chicken Kolhapuri — Chicken dish photo
+- Sukkha Chicken — Chicken dish photo
+- Paneer Mushroom Masala — Paneer dish photo
+- Mushroom Kadhai — General food photo
+- Paneer Butter Masala — Paneer dish photo
+- Mushroom Butter Masala — General food photo
+- Dal Khichdi Tadka — Rice dish photo
+- Veg Kolhapuri — General food photo
+- Mushroom Chilli — General food photo
+- Chicken Tandoori (Full) — Chicken dish photo
+- Chicken Tandoori (Half) — Chicken dish photo
+- Canacraft Fire Lollipop — Chicken dish photo
+- Prawns Peri Peri — Seafood photo
+- Surmai Tawa Fry — General food photo
+- Chicken Tikka — Chicken dish photo
+- Corn Chana Chat — General food photo
+- Aloo Chat — General food photo
+- Corn Chilli — General food photo
+- Butter Corn Chat — General food photo
+- Boil Channa Mix — General food photo
+- Wafers — General food photo
+- Butter Naan — General food photo
+- Naan — General food photo
+- Butter Roti — General food photo
+- Roti — General food photo
+- Chapathi — General food photo
+- Mumbai Pilsner 1L — General food photo
+- Mumbai Pilsner 500ml — General food photo
+- Mumbai Pilsner 330ml — General food photo
+- Mumbai Pilsner 210ml — General food photo
+- Chivas Regal · 180ml — General food photo
+- Chivas Regal · 60ml — General food photo
+- Chivas Regal · 30ml — General food photo
+- Ballantine · 180ml — General food photo
+- Ballantine · 60ml — General food photo
+- Ballantine · 30ml — General food photo
+- Jameson · 180ml — General food photo
+- Jameson · 60ml — General food photo
+- Jameson · 30ml — General food photo
+- Black Label · 180ml — General food photo
+- Black Label · 60ml — General food photo
+- Black Label · 30ml — General food photo
+- 100 Pipers · 180ml — General food photo
+- 100 Pipers · 60ml — General food photo
+- 100 Pipers · 30ml — General food photo
+- Black & White · 180ml — General food photo
+- Black & White · 60ml — General food photo
+- Black & White · 30ml — General food photo
+- Teachers · 180ml — General food photo
+- Teachers · 60ml — General food photo
+- Teachers · 30ml — General food photo
+- Vat 69 · 180ml — General food photo
+- Vat 69 · 60ml — General food photo
+- Vat 69 · 30ml — General food photo
+- Black Dog · 180ml — General food photo
+- Black Dog · 60ml — General food photo
+- Black Dog · 30ml — General food photo
+- Red Label · 180ml — General food photo
+- Red Label · 60ml — General food photo
+- Red Label · 30ml — General food photo
+- Antiquity Blue · 180ml — General food photo
+- Antiquity Blue · 60ml — General food photo
+- Antiquity Blue · 30ml — General food photo
+- Blenders Pride Reserve Collection · 180ml — General food photo
+- Blenders Pride Reserve Collection · 60ml — General food photo
+- Blenders Pride Reserve Collection · 30ml — General food photo
+- Oak Gold · 180ml — General food photo
+- Oak Gold · 60ml — General food photo
+- Oak Gold · 30ml — General food photo
+- Blenders Pride Signature · 180ml — General food photo
+- Blenders Pride Signature · 60ml — General food photo
+- Blenders Pride Signature · 30ml — General food photo
+- Blenders Four Element · 180ml — General food photo
+- Blenders Four Element · 60ml — General food photo
+- Blenders Four Element · 30ml — General food photo
+- Signature Premier · 180ml — General food photo
+- Signature Premier · 60ml — General food photo
+- Signature Premier · 30ml — General food photo
+- Royal Stag Barrel · 180ml — General food photo
+- Royal Stag Barrel · 60ml — General food photo
+- Royal Stag Barrel · 30ml — General food photo
+- Oak Silver · 180ml — General food photo
+- Oak Silver · 60ml — General food photo
+- Oak Silver · 30ml — General food photo
+- Royal Stag · 180ml — General food photo
+- Royal Stag · 60ml — General food photo
+- Royal Stag · 30ml — General food photo
+- Royal Challenge · 180ml — General food photo
+- Royal Challenge · 60ml — General food photo
+- Royal Challenge · 30ml — General food photo
+- Xclamation Whisky · 180ml — Spirits/bar glass photo
+- Xclamation Whisky · 60ml — Spirits/bar glass photo
+- Xclamation Whisky · 30ml — Spirits/bar glass photo
+- Bacardi Black Rum · 180ml — Spirits/bar glass photo
+- Bacardi Black Rum · 60ml — Spirits/bar glass photo
+- Bacardi Black Rum · 30ml — Spirits/bar glass photo
+- Bacardi Lemon · 180ml — General food photo
+- Bacardi Lemon · 60ml — General food photo
+- Bacardi Lemon · 30ml — General food photo
+- Absolut Vodka · 180ml — Spirits/bar glass photo
+- Absolut Vodka · 60ml — Spirits/bar glass photo
+- Absolut Vodka · 30ml — Spirits/bar glass photo
+- Absolut Raspberry · 180ml — General food photo
+- Absolut Raspberry · 60ml — General food photo
+- Absolut Raspberry · 30ml — General food photo
+- Romanov (all flavors) · 180ml — General food photo
+- Romanov (all flavors) · 60ml — General food photo
+- Romanov (all flavors) · 30ml — General food photo
+- Magic Moment (all flavors) · 180ml — General food photo
+- Magic Moment (all flavors) · 60ml — General food photo
+- Magic Moment (all flavors) · 30ml — General food photo
+- Smirnoff (all flavors) · 180ml — General food photo
+- Smirnoff (all flavors) · 60ml — General food photo
+- Smirnoff (all flavors) · 30ml — General food photo
+- Xclamation Vodka · 180ml — Spirits/bar glass photo
+- Xclamation Vodka · 60ml — Spirits/bar glass photo
+- Xclamation Vodka · 30ml — Spirits/bar glass photo
+- Belgian Wheat Beer (Witbier) · 1L — Beer/cider glass photo
+- Belgian Wheat Beer (Witbier) · 500ml — Beer/cider glass photo
+- Belgian Wheat Beer (Witbier) · 330ml — Beer/cider glass photo
+- Belgian Wheat Beer (Witbier) · 210ml — Beer/cider glass photo
+- Hefeweizen German Wheat Beer · 1L — Beer/cider glass photo
+- Hefeweizen German Wheat Beer · 500ml — Beer/cider glass photo
+- Hefeweizen German Wheat Beer · 330ml — Beer/cider glass photo
+- Hefeweizen German Wheat Beer · 210ml — Beer/cider glass photo
+- Kokum Cider · 1L — Beer/cider glass photo
+- Kokum Cider · 500ml — Beer/cider glass photo
+- Kokum Cider · 330ml — Beer/cider glass photo
+- Kokum Cider · 210ml — Beer/cider glass photo
+- Kala Khatta Cider · 1L — Beer/cider glass photo
+- Kala Khatta Cider · 500ml — Beer/cider glass photo
+- Kala Khatta Cider · 330ml — Beer/cider glass photo
+- Kala Khatta Cider · 210ml — Beer/cider glass photo
+- Mango Cider · 1L — Beer/cider glass photo
+- Mango Cider · 500ml — Beer/cider glass photo
+- Mango Cider · 330ml — Beer/cider glass photo
+- Mango Cider · 210ml — Beer/cider glass photo
+- Coffee Orange · 1L — General food photo
+- Coffee Orange · 500ml — General food photo
+- Coffee Orange · 330ml — General food photo
+- Coffee Orange · 210ml — General food photo
+- Guava Cider · 1L — Beer/cider glass photo
+- Guava Cider · 500ml — Beer/cider glass photo
+- Guava Cider · 330ml — Beer/cider glass photo
+- Guava Cider · 210ml — Beer/cider glass photo
